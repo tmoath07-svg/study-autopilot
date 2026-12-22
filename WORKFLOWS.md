@@ -19,6 +19,17 @@ Process all available tasks in one category before moving to the next.
 
 **Efficiency rule:** reduce navigation overhead, not the actual work. Do not rush past questions or leave tasks unfinished.
 
+## A1. Inside-task execution loop (mandatory)
+Opening a task is only the start. Do not return to the main task list until the permitted work is completed or a specific blocker is confirmed.
+
+1. Open the actual question interface; if the first page is only an overview, use **ابدأ / متابعة / حل** when available.
+2. Read each question and its choices or response field. Track the question count and progress.
+3. Solve each permitted question. If authorized platform interaction is available, enter/select the response in the correct field and use **التالي / حفظ**.
+4. Continue through all permitted questions. Do not leave after merely viewing the task or reading its instructions.
+5. Review unanswered questions, then use **إنهاء / تسليم** only when requested and permitted.
+6. Verify the platform's completion/submission state before returning to the task list.
+7. If the interface prevents question access or answer entry, record the exact limitation; never label the task completed.
+
 ## A. New task
 1. Open the task and capture its title, subject, deadline, points, instructions, and status.
 2. Open every attachment.
