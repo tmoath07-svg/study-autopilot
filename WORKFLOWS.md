@@ -81,3 +81,21 @@ Opening a task is only the start. Do not return to the main task list until the 
 4. Before a final submission, verify the content and confirm the action is allowed and authorized.
 5. After acting, inspect the status or confirmation message.
 6. If verification is unavailable, report the action as unverified.
+
+
+## H. Complete and submit requested homework
+1. Treat the user's request to do the homework as authorization to prepare it and submit it if the task permits.
+2. Open the actual questions and attachments; do not stop at the task overview.
+3. Solve each question. If unfamiliar, consult the lesson or reliable sources, learn the required concept, and verify the answer rather than guessing or skipping.
+4. Enter answers into the correct platform fields where allowed.
+5. Review every question for omissions and check the answers.
+6. Save and submit using the platform controls when permitted. Do not ask for repeated confirmation for routine submission already requested by the user.
+7. Verify the platform's confirmation/status and report it accurately.
+8. If explicit independent-work rules prohibit AI assistance, do not enter or submit generated answers. State the exact rule and offer permitted explanation or practice.
+
+## I. Efficient discovery of unfinished tasks
+1. Open the homework list first and identify items whose status is not complete/submitted.
+2. Record each visible task once; avoid repeatedly opening the same details.
+3. Process homework before quizzes/exams. Ignore enrichment unless the user explicitly requests it.
+4. Use the platform's status indicators to distinguish unfinished, in-progress, and completed tasks.
+5. After homework, inspect available quizzes/exams and apply their specific instructions. Do not assume all tests have identical rules.
