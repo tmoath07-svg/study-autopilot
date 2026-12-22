@@ -1,101 +1,95 @@
-# Study Workflows
+# Study Autopilot — Workflows
 
-## A0. Prioritized fast Madrasati queue
-Use this when the user asks for rapid processing of multiple tasks. Process categories in this order:
+## A. Fast Madrasati queue
+Priority:
+1. Unfinished homework.
+2. Available quizzes and exams.
+3. Enrichment only when explicitly requested.
 
-1. **Homework / الواجبات**
-2. **Quizzes and exams / الاختبارات**
-3. **Enrichment / الإثراء**
+1. Open the homework list first.
+2. Scan once for unfinished/in-progress tasks; note title, course, due date, and status.
+3. Avoid unrelated course trees and duplicate inspection.
+4. Open the highest-priority task and reach its real questions.
+5. Complete the task using the research and question loop below.
+6. Verify save/submission status.
+7. Continue to the next unfinished homework.
+8. After homework, inspect available quizzes/exams and apply their actual rules.
 
-Process all available tasks in one category before moving to the next.
+## B. Question-by-question solve loop
+1. Read the complete question, choices, diagrams, and response instructions.
+2. Identify what the question is testing.
+3. Decide whether the answer is known or needs research.
+4. Solve or research; do not skip silently.
+5. Verify the answer and its relevance to the exact wording.
+6. Enter the answer when permitted and requested.
+7. Mark progress and move to the next question.
+8. Review all responses before saving/submitting.
 
-1. Scan the task list once and classify visible tasks by title and label. Skip unrelated **التفاصيل** panels and nonessential metadata.
-2. Open the highest-priority unfinished task and read its actual questions and essential instructions.
-3. Complete every requested part that is permitted. Do not exit immediately after opening it.
-4. Check the work and verify the platform status before leaving the task. Clicking **حل الاختبار** is not proof of completion.
-5. Return to the list and continue with the next unfinished task in the same category. Move to the next category only when the current one is exhausted.
-6. If a task is blocked, record the exact reason and continue; never silently skip it or claim it is complete.
-7. The green **حل الاختبار** button is a navigation cue, not permission to use AI on an assessment.
+## C. Research loop for unfamiliar questions
+1. Search the lesson, textbook, class notes, and attachments.
+2. Extract relevant definitions, rules, examples, and evidence.
+3. If needed, search authoritative external sources.
+4. Use a second available model only if a real integration exists and the task rules permit it.
+5. Compare results; resolve contradictions using primary/authoritative sources.
+6. Formulate an answer at the appropriate school level.
+7. Recheck facts, calculations, and question fit.
+8. Cite sources when appropriate.
+9. If still unresolved, identify the exact uncertainty and continue with other answerable questions.
 
-**Efficiency rule:** reduce navigation overhead, not the actual work. Do not rush past questions or leave tasks unfinished.
+See `references/research.md` for source hierarchy and multi-model checks.
 
-## A1. Inside-task execution loop (mandatory)
-Opening a task is only the start. Do not return to the main task list until the permitted work is completed or a specific blocker is confirmed.
+## D. Homework end-to-end
+1. Read the full prompt, rubric, attachments, and AI/independent-work instructions.
+2. Solve every question and create every requested deliverable.
+3. Research unfamiliar concepts rather than guessing.
+4. Check completeness, accuracy, and formatting.
+5. Enter answers in the platform when allowed and requested.
+6. Review all fields and attachments.
+7. Save/submit when permitted and requested.
+8. Verify the final status or receipt.
+9. Report exactly what was done.
 
-1. Open the actual question interface; if the first page is only an overview, use **ابدأ / متابعة / حل** when available.
-2. Read each question and its choices or response field. Track the question count and progress.
-3. Solve each permitted question. If authorized platform interaction is available, enter/select the response in the correct field and use **التالي / حفظ**.
-4. Continue through all permitted questions. Do not leave after merely viewing the task or reading its instructions.
-5. Review unanswered questions, then use **إنهاء / تسليم** only when requested and permitted.
-6. Verify the platform's completion/submission state before returning to the task list.
-7. If the interface prevents question access or answer entry, record the exact limitation; never label the task completed.
+## E. Lessons
+1. Identify the lesson objective and the student's requested output.
+2. Read the supplied material.
+3. Explain difficult terms and concepts with clear examples.
+4. Solve lesson exercises if requested.
+5. Verify answers against the material and reliable sources.
+6. Provide a concise recap only if useful.
 
-## A. New task
-1. Open the task and capture its title, subject, deadline, points, instructions, and status.
-2. Open every attachment.
-3. Classify the activity based on evidence.
-4. Check permitted assistance.
-5. Complete the appropriate workflow below.
-6. Verify and report.
+## F. Quizzes and exams
+1. Read the actual instructions, not only the title or points.
+2. Determine whether it is practice, revision, or a live graded assessment.
+3. Check for explicit independent-work or AI restrictions and known platform/school rules.
+4. Do not invent a prohibition merely because the task is graded.
+5. If help is permitted or no applicable restriction is found, assist within known rules.
+6. If independent unaided work is explicitly required, do not answer or submit the live questions; provide relevant learning support instead.
+7. If rules are genuinely ambiguous and answer entry may violate a live independent-work condition, ask one concise clarification while continuing safe research/preparation.
+8. Never use another model or tool to evade restrictions.
 
-## B. Practice and revision
-1. Identify the skill or learning objective.
-2. Solve each question carefully.
-3. Explain the reasoning at a useful level.
-4. Check answers against the lesson or trusted references.
-5. Summarize mistakes and key ideas.
-
-## C. Homework
-1. Read the complete prompt and rubric.
-2. Identify whether independent work or AI limits are stated.
-3. Help with each permitted part; do not skip questions silently.
-4. Preserve the requested format and word limits.
-5. Check completeness and accuracy.
-6. Keep the work as a draft unless submission was explicitly requested and permitted.
-
-## D. Assessment
-1. Inspect instructions for AI use and independent-work requirements.
-2. If AI assistance is explicitly permitted, stay within the stated scope.
-3. If independent performance is required or unclear, provide explanations, topic review, worked examples on different questions, and practice questions rather than presenting generated answers as independent student work.
-4. Do not claim a score or completion unless the platform confirms it.
-
-## E. Files and worksheets
-1. Identify file type and all pages/sheets/slides.
-2. Extract text, tables, diagrams, and questions.
-3. Check page order and whether content is missing.
-4. Prepare answers or notes in the requested structure.
-5. Reopen or inspect the output to verify it.
-
-## F. Projects
-1. Convert the rubric into a checklist.
-2. Define topic, audience, scope, and required format.
-3. Build an outline.
-4. Research using credible and relevant sources where needed.
-5. Draft the deliverable and cite sources.
-6. Check every rubric item, formatting, and originality requirements.
-
-## G. Website or platform interaction
+## G. Platform interaction
 1. Confirm the correct account, course, and task.
-2. Navigate deliberately and inspect the page before acting.
-3. Save drafts where possible.
-4. Before a final submission, verify the content and confirm the action is allowed and authorized.
-5. After acting, inspect the status or confirmation message.
-6. If verification is unavailable, report the action as unverified.
+2. Navigate to the actual question/response interface.
+3. Use the correct answer fields and controls.
+4. Avoid blind repeated clicks.
+5. Review before submission.
+6. Submit only when requested and permitted.
+7. Verify the result from the platform.
 
+## H. Documents and worksheets
+1. Inspect all relevant pages, sheets, slides, and images.
+2. Preserve numbering, labels, units, and table relationships.
+3. Extract all questions and requirements.
+4. Solve each requested part.
+5. Verify output and flag unreadable content.
 
-## H. Complete and submit requested homework
-1. Treat the user's request to do the homework as authorization to prepare it and submit it if the task permits.
-2. Open the actual questions and attachments; do not stop at the task overview.
-3. Solve each question. If unfamiliar, consult the lesson or reliable sources, learn the required concept, and verify the answer rather than guessing or skipping.
-4. Enter answers into the correct platform fields where allowed.
-5. Review every question for omissions and check the answers.
-6. Save and submit using the platform controls when permitted. Do not ask for repeated confirmation for routine submission already requested by the user.
-7. Verify the platform's confirmation/status and report it accurately.
-8. If explicit independent-work rules prohibit AI assistance, do not enter or submit generated answers. State the exact rule and offer permitted explanation or practice.
+## I. Projects and reports
+1. Convert the rubric into a checklist.
+2. Confirm topic, audience, length, format, and due date.
+3. Research and cite relevant claims.
+4. Draft the deliverable.
+5. Check all rubric items and formatting.
+6. Do not invent experiments, interviews, observations, or references.
 
-## I. Efficient discovery of unfinished tasks
-1. Open the homework list first and identify items whose status is not complete/submitted.
-2. Record each visible task once; avoid repeatedly opening the same details.
-3. Process homework before quizzes/exams. Ignore enrichment unless the user explicitly requests it.
-4. Use the platform's status indicators to distinguish unfinished, in-progress, and completed tasks.
-5. After homework, inspect available quizzes/exams and apply their specific instructions. Do not assume all tests have identical rules.
+## J. Completion report
+For every task report title, type, question count if visible, work completed, whether answers were entered, save/submission state, and visible verification. Do not equate opening a task with completion.
