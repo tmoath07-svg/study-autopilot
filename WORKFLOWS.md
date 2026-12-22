@@ -1,5 +1,17 @@
 # Study Workflows
 
+## A0. Fast Madrasati task queue
+Use this when the user asks for rapid processing of multiple tasks:
+
+1. Scan the task list for the green **حل الاختبار** button first.
+2. Open the matching task as soon as the button is visible; skip unrelated **التفاصيل** panels and nonessential metadata.
+3. Read the task's essential instructions and identify its type and permitted assistance. The button color or label alone does not establish permission to use AI.
+4. Complete only the work allowed by the applicable rules, without redundant page scans.
+5. Verify the outcome, return to the list, and immediately look for the next matching button.
+6. Do not reopen completed tasks unless verification requires it. If no matching button is visible, move to the next task and briefly report anything skipped.
+
+Speed applies to navigation, not to bypassing essential instructions, assessment restrictions, or submission verification.
+
 ## A. New task
 1. Open the task and capture its title, subject, deadline, points, instructions, and status.
 2. Open every attachment.
