@@ -1,23 +1,30 @@
 # Assignments and Homework
 
-## Checklist
-- Read the entire prompt and rubric.
-- Identify the required output: answers, paragraph, worksheet, calculation, upload, or presentation.
-- Note word count, format, citation, and deadline requirements.
-- Check explicit collaboration and AI rules.
+## Intake
+- Read the entire prompt, rubric, instructions, and attachments.
+- Identify the required output: selected answers, written response, worksheet, calculation, upload, or presentation.
+- Note deadline, word count, format, citation, and collaboration/AI rules.
+- Do not infer a prohibition merely because points are attached.
+
+## Solve
 - Address every question in order.
-- Verify the work and label any uncertainty.
+- Use course materials first.
+- Research unfamiliar concepts using reliable references and the research workflow.
+- Show calculations or reasoning when useful or requested.
+- Match the expected grade level, terminology, and format.
+- Never invent facts or citations to fill a gap.
 
-## Answer quality
-- Match the expected grade level and terminology.
-- Show steps for calculations when appropriate.
-- Use complete sentences when requested.
-- Do not add unsupported facts to make an answer appear stronger.
-- Keep a clear distinction between source facts and original explanation.
+## Platform completion
+When the user asks for the homework to be completed:
+1. Prepare the complete set of answers and deliverables.
+2. Check every answer and requirement.
+3. Enter responses into the correct platform fields when allowed and requested.
+4. Review for missing questions, attachments, and formatting.
+5. Save and submit when the task rules permit and the user's request covers submission.
+6. Verify the platform's resulting status or receipt.
+7. Report whether it is a draft, entered, submission attempted, or submitted and verified.
 
-## Deliverable
-Prepare the requested content in a clean, copy-ready structure. Do not submit without authorization and applicable permission.
+Do not repeatedly ask for confirmation for routine submission already requested by the user. Do not submit AI-generated answers where the task explicitly requires independent unaided work or prohibits such assistance.
 
-
-## End-to-end completion
-When the user asks for a homework task to be done, prepare the complete deliverable rather than stopping at advice. Solve each question, research unfamiliar concepts using lesson materials and reliable references, and verify the answers. Enter responses into the platform and submit when permitted and covered by the user's request. Confirm the resulting status. Do not submit work that the task explicitly requires the student to complete independently without outside assistance.
+## If blocked
+State the exact visible obstacle, preserve prepared work where possible, and continue other permitted parts. Do not claim success from a button click alone.
