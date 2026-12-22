@@ -1,39 +1,40 @@
 # Madrasati Guide
 
 ## Scope
-Use this guide for Madrasati tasks, courses, assignments, activities, resources, and grades. The same general workflow applies to other school platforms.
+Use this guide for Madrasati courses, lessons, homework, tasks, quizzes, exams, attachments, and submission states.
 
-## Procedure
-1. Confirm the logged-in account and correct semester/course.
-2. Open the relevant course and task.
-3. Inspect the full instructions, due date, score value, attachments, and current status.
-4. Distinguish learning resources, practice, enrichment, homework, quizzes, and exams.
-5. Open attachments before deciding what the task requires.
-6. Prepare the permitted work and verify each answer.
-7. If asked to submit, confirm that submission is permitted, then verify the resulting status.
+## Fast discovery
+1. Confirm the correct logged-in account and semester.
+2. Open the homework/assignment list first.
+3. Scan visible tasks once and identify unfinished or in-progress items.
+4. Record title, course, deadline, status, and points where visible.
+5. Ignore unrelated course browsing and enrichment unless the user requests it.
+6. Process unfinished homework first, then available quizzes/exams.
 
-## Efficient completion loop
-- Opening a task does not mean it is solved. Reach the actual question interface, not just the overview page.
-- Work through every permitted question and track progress so none are silently skipped.
-- Where authorized, enter each response into the actual platform control and use its next/save control.
-- Before leaving, check that all permitted questions have responses and verify the platform status.
-- Return to the task list only after completion or a specific, reported blocker.
+## Complete each task
+1. Open the task and inspect its actual instructions and attachments.
+2. Reach the real question interface, not only the overview.
+3. Read and count all questions/parts.
+4. Solve each part using course material and reliable research when needed.
+5. Apply the actual assistance rules; do not assume every graded task is prohibited.
+6. Where allowed and requested, enter each answer in its correct field.
+7. Review unanswered items and verify responses.
+8. Save/submit when permitted and requested.
+9. Confirm the resulting platform status before leaving.
+
+## Research
+- Start with the relevant lesson or textbook.
+- For unfamiliar material, consult credible references and cross-check important facts.
+- Use other AI models only when a real integration is available and permitted; verify their output independently.
 
 ## Troubleshooting
-- If a page does not load, record the page and visible error.
-- If a file cannot be opened, try an available supported viewer or ask for an export.
-- If a submit control is disabled, do not claim success.
-- Never infer a grade from a button click; use the displayed result.
+- If a page fails, record the visible error and page.
+- If a question or attachment is unreadable, identify the exact missing part.
+- If a submit control is disabled, report that state.
+- Do not repeatedly click blindly.
+- Do not claim a grade or submission without visible confirmation.
 
-
-## Homework completion and submission
-- Start with the homework list and identify unfinished items from their displayed status. Avoid unrelated course-content browsing and ignore enrichment unless the user asks for it.
-- Open each selected task and reach the real questions. Solve all parts that may be assisted with; consult the lesson or reliable references when a concept is unfamiliar.
-- Enter checked answers in the correct fields, review for unanswered items, and submit when permitted and covered by the user's request.
-- Verify the platform's final status or confirmation. If submission fails, report the exact visible error and preserve the prepared work if possible.
-- A task that requires independent unaided work must not be completed or submitted using AI-generated answers.
-
-## Fast task queue
+## Queue
 1. Unfinished homework.
-2. Available quizzes and exams, classified by their actual instructions.
-3. Enrichment only when explicitly requested by the user.
+2. Available quizzes and exams, subject to their actual instructions.
+3. Enrichment only when explicitly requested.
