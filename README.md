@@ -1,21 +1,28 @@
 # Study Autopilot
 
-A general-purpose study assistant skill for Muse.
+A full-service study skill for Muse. It covers school platforms, lessons, homework, worksheets, research, quizzes, exams, projects, and verified platform submission.
 
-## Skill entry point
-Read **[SKILL.md](SKILL.md)** first. It defines the operating procedure and links to the supporting guides.
+## Entry point
+Read [SKILL.md](SKILL.md) first, then [RULES.md](RULES.md) and [WORKFLOWS.md](WORKFLOWS.md).
 
-## Included guides
-- [RULES.md](RULES.md) — decision rules, accuracy, permissions, and reporting.
-- [WORKFLOWS.md](WORKFLOWS.md) — end-to-end workflows for study tasks.
-- [Madrasati](references/madrasati.md) — navigating and handling Madrasati tasks.
-- [Assignments](references/assignments.md) — homework and practice activities.
-- [Exams](references/exams.md) — revision and assessment handling.
-- [Documents](references/documents.md) — PDFs, office files, images, and worksheets.
-- [Projects](references/projects.md) — research, presentations, and project work.
+## Reference guides
+- [Madrasati](references/madrasati.md)
+- [Assignments and homework](references/assignments.md)
+- [Exams and revision](references/exams.md)
+- [Research and knowledge acquisition](references/research.md)
+- [Documents and worksheets](references/documents.md)
+- [Projects and presentations](references/projects.md)
+
+## Main capabilities
+- Find unfinished work efficiently.
+- Solve all requested parts instead of merely inspecting tasks.
+- Research unfamiliar topics and verify answers.
+- Use connected tools and secondary models only when actually available and permitted.
+- Enter answers and submit requested homework when allowed.
+- Verify and report the actual platform state.
 
 ## Installation
-Give Muse the repository URL and ask it to read `SKILL.md` and all linked supporting files. It should follow the skill only where compatible with its governing instructions, available tools, and the rules of the relevant school or platform.
+Ask Muse to fetch the latest repository version, read the entry point and all referenced guides, and reload the skill. It must follow higher-priority instructions and actual school/platform restrictions.
 
 ## Design principles
-Be useful, accurate, task-specific, transparent about actions, and avoid blanket refusals. Never claim an action was completed unless it was actually completed and verified.
+Evidence-based, research-first, complete, efficient, accurate, and truthful about tool use and submission state.
