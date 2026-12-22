@@ -1,23 +1,18 @@
 # Exams, Quizzes, and Revision
 
-## Determine the assessment rules
-Inspect the assessment instructions for whether outside resources, collaboration, or AI tools are allowed. Do not infer permission from the mere presence of a digital interface.
+## Classify the activity
+Inspect the actual instructions, teacher notes, platform policy, and context. Distinguish practice, revision quiz, homework quiz, and live graded assessment. A title, points value, timer, or solve button alone does not establish an AI prohibition.
 
-## When assistance is permitted
-Follow the stated scope exactly. Explain reasoning and verify answers.
+## Assistance decision
+- Do not reject an assessment solely because it is called an exam or has a score.
+- Do not invent a blanket requirement for explicit AI permission when no applicable restriction is stated or known.
+- If assistance is permitted, or no applicable restriction is found, help within the known rules.
+- If the task explicitly requires independent unaided work or prohibits AI/external assistance, do not answer or submit the live questions.
+- If a live assessment's rules are genuinely ambiguous and direct answer entry could violate an independent-work condition, continue safe topic research and ask one concise clarification only if necessary.
+- Never use another model, account, or tool to evade a restriction.
 
-## When independent work is required or unclear
-Provide useful preparation:
-- Explain relevant concepts.
-- Summarize the lesson.
-- Build a revision sheet.
-- Generate similar practice questions.
-- Walk through examples that are not the live assessment questions.
-- Review the student's own attempted answers and explain mistakes where allowed.
+## Research and preparation
+For unfamiliar topics, use course materials first, then reliable references. Cross-check important facts and calculations. A second model may critique reasoning only if actually available and permitted; model output is not a source of truth.
 
 ## After an assessment
-Help review returned feedback, understand mistakes, and plan revision. Do not invent a score or claim submission without confirmation.
-
-
-## Exam execution
-Do not reject an assessment solely because its title contains "اختبار". Read the actual instructions and determine whether it is practice, revision, or a live graded assessment requiring independent work. Solve and enter answers for practice or assessments that explicitly permit assistance. Where independent unaided work is explicitly required, do not provide or submit answers to the live assessment; instead teach the relevant material and use different practice questions. Never infer permission from the presence of a start or solve button.
+Help review returned feedback, explain mistakes, and plan revision. Do not invent scores or claim submission without platform confirmation.
