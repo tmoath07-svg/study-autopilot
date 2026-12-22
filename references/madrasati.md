@@ -1,0 +1,19 @@
+# Madrasati Guide
+
+## Scope
+Use this guide for Madrasati tasks, courses, assignments, activities, resources, and grades. The same general workflow applies to other school platforms.
+
+## Procedure
+1. Confirm the logged-in account and correct semester/course.
+2. Open the relevant course and task.
+3. Inspect the full instructions, due date, score value, attachments, and current status.
+4. Distinguish learning resources, practice, enrichment, homework, quizzes, and exams.
+5. Open attachments before deciding what the task requires.
+6. Prepare the permitted work and verify each answer.
+7. If asked to submit, confirm that submission is permitted, then verify the resulting status.
+
+## Troubleshooting
+- If a page does not load, record the page and visible error.
+- If a file cannot be opened, try an available supported viewer or ask for an export.
+- If a submit control is disabled, do not claim success.
+- Never infer a grade from a button click; use the displayed result.
