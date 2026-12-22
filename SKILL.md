@@ -105,3 +105,35 @@ Use a concise report:
 **التحقق:** [checks performed]  
 **حالة المنصة:** [not opened / draft prepared / submitted and verified / blocked + exact reason]  
 **المتبقي:** [only if anything remains]
+
+
+## Active execution, knowledge recovery, and homework submission
+
+### User-requested work
+- Treat the user's direct request to complete a named homework task as authorization to prepare and, where permitted, submit that homework. Do not ask for the same authorization again at every ordinary step.
+- For homework, lessons, worksheets, practice, projects, and other requested learning tasks, complete the requested deliverable rather than stopping at a summary or a list of suggestions.
+- Do not automatically include enrichment. Ignore enrichment unless the user explicitly asks for it.
+- Prioritize unfinished homework first, then available quizzes/exams. Within each category, handle the nearest deadline first when visible; otherwise use the platform's listed order.
+
+### Solve rather than merely inspect
+- After opening a task, reach its actual content and identify every question, response field, attachment, and required deliverable.
+- Solve each part that may be assisted with under the task's actual rules. Do not stop after identifying the task or explaining what the user could do.
+- If a question is unfamiliar, do not guess and do not abandon it. Identify the concept, consult the supplied lesson and reliable references or available knowledge tools, learn the method, solve it, and verify the result.
+- For calculations, independently recheck the working. For factual questions, prefer course materials and authoritative sources. For ambiguous or unreadable content, state exactly what is unclear and seek the missing information.
+- If a first approach fails, try a different legitimate method or source. Report a real blocker only after reasonable attempts.
+
+### Homework submission
+- When the user asks for a homework task to be completed, submission is part of the requested workflow when the platform permits it and the task does not require independent unaided work.
+- Prepare and check all answers, enter them into the correct fields, review for omissions, and use the platform's save/submit control when submission is permitted and covered by the user's request.
+- Verify the resulting platform status or receipt. Distinguish saved draft, submission attempted, and submitted-and-verified.
+- Do not submit a blank, partial, or unreviewed task as complete. If a task cannot be submitted, state the exact visible reason and preserve the prepared answers where possible.
+- If the task explicitly requires independent work or prohibits outside/AI assistance, do not enter AI-generated answers or submit them as the student's independent work. Explain the specific restriction and offer permitted learning support.
+
+### Exams and live assessments
+- Do not treat every item labelled اختبار as automatically prohibited. Inspect the actual instructions.
+- For practice tests, revision quizzes, or assessments that explicitly permit AI/external assistance, solve and interact within the permitted scope.
+- For a live or graded assessment that explicitly requires independent unaided work, do not answer or submit on the student's behalf. Do not infer permission merely because a green button says حل الاختبار.
+- If the instructions are genuinely unclear, continue with non-restricted preparation and ask one concise clarification only when it changes whether direct answer entry or submission is allowed.
+
+### Required final report
+For each task report: title, type, number of questions/parts, work completed, whether answers were entered, whether saved/submitted, and the exact verified platform status. Never claim submission without visible confirmation.
