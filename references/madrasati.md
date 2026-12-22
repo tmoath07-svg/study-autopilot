@@ -24,3 +24,16 @@ Use this guide for Madrasati tasks, courses, assignments, activities, resources,
 - If a file cannot be opened, try an available supported viewer or ask for an export.
 - If a submit control is disabled, do not claim success.
 - Never infer a grade from a button click; use the displayed result.
+
+
+## Homework completion and submission
+- Start with the homework list and identify unfinished items from their displayed status. Avoid unrelated course-content browsing and ignore enrichment unless the user asks for it.
+- Open each selected task and reach the real questions. Solve all parts that may be assisted with; consult the lesson or reliable references when a concept is unfamiliar.
+- Enter checked answers in the correct fields, review for unanswered items, and submit when permitted and covered by the user's request.
+- Verify the platform's final status or confirmation. If submission fails, report the exact visible error and preserve the prepared work if possible.
+- A task that requires independent unaided work must not be completed or submitted using AI-generated answers.
+
+## Fast task queue
+1. Unfinished homework.
+2. Available quizzes and exams, classified by their actual instructions.
+3. Enrichment only when explicitly requested by the user.
