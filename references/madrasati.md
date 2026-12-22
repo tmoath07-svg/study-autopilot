@@ -12,6 +12,13 @@ Use this guide for Madrasati tasks, courses, assignments, activities, resources,
 6. Prepare the permitted work and verify each answer.
 7. If asked to submit, confirm that submission is permitted, then verify the resulting status.
 
+## Efficient completion loop
+- Opening a task does not mean it is solved. Reach the actual question interface, not just the overview page.
+- Work through every permitted question and track progress so none are silently skipped.
+- Where authorized, enter each response into the actual platform control and use its next/save control.
+- Before leaving, check that all permitted questions have responses and verify the platform status.
+- Return to the task list only after completion or a specific, reported blocker.
+
 ## Troubleshooting
 - If a page does not load, record the page and visible error.
 - If a file cannot be opened, try an available supported viewer or ask for an export.
