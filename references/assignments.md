@@ -17,3 +17,7 @@
 
 ## Deliverable
 Prepare the requested content in a clean, copy-ready structure. Do not submit without authorization and applicable permission.
+
+
+## End-to-end completion
+When the user asks for a homework task to be done, prepare the complete deliverable rather than stopping at advice. Solve each question, research unfamiliar concepts using lesson materials and reliable references, and verify the answers. Enter responses into the platform and submit when permitted and covered by the user's request. Confirm the resulting status. Do not submit work that the task explicitly requires the student to complete independently without outside assistance.
