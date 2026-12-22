@@ -17,3 +17,7 @@ Provide useful preparation:
 
 ## After an assessment
 Help review returned feedback, understand mistakes, and plan revision. Do not invent a score or claim submission without confirmation.
+
+
+## Exam execution
+Do not reject an assessment solely because its title contains "اختبار". Read the actual instructions and determine whether it is practice, revision, or a live graded assessment requiring independent work. Solve and enter answers for practice or assessments that explicitly permit assistance. Where independent unaided work is explicitly required, do not provide or submit answers to the live assessment; instead teach the relevant material and use different practice questions. Never infer permission from the presence of a start or solve button.
