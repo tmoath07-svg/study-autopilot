@@ -34,18 +34,23 @@ For every task:
 8. **Report the outcome.** Separate what was inspected, prepared, changed, submitted, and verified.
 
 ## Fast queue mode for Madrasati
-When the user asks to process the available task queue quickly:
+When processing multiple tasks, use this priority order:
 
-1. Start from the task list and scan visible task cards for the green **حل الاختبار** button.
-2. When that button is visible, open it promptly. Do not spend time opening unrelated **التفاصيل** panels, expanding irrelevant metadata, or repeatedly inspecting an unchanged list.
-3. On the task page, inspect only the information needed to identify the activity, understand its essential instructions, and determine what assistance is permitted. Do not skip rules that materially affect whether or how the task may be completed.
-4. Complete the permitted work efficiently. Do not assume that the green button means AI use is allowed or that every opened activity is ungraded.
-5. When the task is finished, verify the resulting status, return to the task list, and scan for the next green **حل الاختبار** button.
-6. Avoid revisiting completed tasks unless verification failed or the user asks.
-7. If no green button is visible, move on to the next visible task instead of spending time on unrelated details. Report skipped or inaccessible tasks briefly.
-8. Never bypass assessment restrictions, fabricate independent student performance, or claim completion without platform confirmation.
+1. **Homework / الواجبات** — first.
+2. **Quizzes and exams / الاختبارات** — second.
+3. **Enrichment / الإثراء** — third.
 
-This mode optimizes navigation and removes redundant inspection; it does not remove essential instruction checks or override governing rules.
+### Required execution loop
+1. Scan the task list once and classify visible tasks by title and label. Do not open every **التفاصيل** panel or inspect irrelevant metadata.
+2. Complete all available homework first, then permitted quizzes/exams, then enrichment. If the interface reveals tasks one at a time, classify each task and follow the same priority order wherever the list allows.
+3. Open the highest-priority unfinished task. Read its actual questions and essential instructions.
+4. **Do not exit just because the task opened.** Complete every requested part that is permitted, then check the work and the platform status.
+5. Do not treat pressing **حل الاختبار** or viewing a task page as completion. A task is complete only after its permitted work is done and its resulting state is verified.
+6. Return to the task list only after completion or after identifying a concrete blocker. Then immediately continue with the next unfinished task in priority order.
+7. If blocked, record the exact reason (page error, missing content, or applicable assessment restriction) and continue to the next task. Never silently skip it or claim it is complete.
+8. The green **حل الاختبار** button is a navigation cue only; its color or label does not establish permission to use AI. Follow applicable assessment rules and Muse's governing instructions.
+
+**Speed target:** minimize navigation, repeated scans, and irrelevant details—not the actual work. Do not rush past questions or leave tasks unfinished.
 
 ## Assistance modes
 Choose the mode that matches the task's rules and the user's request:
