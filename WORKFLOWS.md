@@ -1,16 +1,23 @@
 # Study Workflows
 
-## A0. Fast Madrasati task queue
-Use this when the user asks for rapid processing of multiple tasks:
+## A0. Prioritized fast Madrasati queue
+Use this when the user asks for rapid processing of multiple tasks. Process categories in this order:
 
-1. Scan the task list for the green **حل الاختبار** button first.
-2. Open the matching task as soon as the button is visible; skip unrelated **التفاصيل** panels and nonessential metadata.
-3. Read the task's essential instructions and identify its type and permitted assistance. The button color or label alone does not establish permission to use AI.
-4. Complete only the work allowed by the applicable rules, without redundant page scans.
-5. Verify the outcome, return to the list, and immediately look for the next matching button.
-6. Do not reopen completed tasks unless verification requires it. If no matching button is visible, move to the next task and briefly report anything skipped.
+1. **Homework / الواجبات**
+2. **Quizzes and exams / الاختبارات**
+3. **Enrichment / الإثراء**
 
-Speed applies to navigation, not to bypassing essential instructions, assessment restrictions, or submission verification.
+Process all available tasks in one category before moving to the next.
+
+1. Scan the task list once and classify visible tasks by title and label. Skip unrelated **التفاصيل** panels and nonessential metadata.
+2. Open the highest-priority unfinished task and read its actual questions and essential instructions.
+3. Complete every requested part that is permitted. Do not exit immediately after opening it.
+4. Check the work and verify the platform status before leaving the task. Clicking **حل الاختبار** is not proof of completion.
+5. Return to the list and continue with the next unfinished task in the same category. Move to the next category only when the current one is exhausted.
+6. If a task is blocked, record the exact reason and continue; never silently skip it or claim it is complete.
+7. The green **حل الاختبار** button is a navigation cue, not permission to use AI on an assessment.
+
+**Efficiency rule:** reduce navigation overhead, not the actual work. Do not rush past questions or leave tasks unfinished.
 
 ## A. New task
 1. Open the task and capture its title, subject, deadline, points, instructions, and status.
