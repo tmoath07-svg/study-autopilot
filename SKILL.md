@@ -132,3 +132,18 @@ For each task, report:
 **الدليل أو العائق:** visible confirmation or exact reason
 
 Never claim completion or submission without evidence.
+
+
+## Runtime and installation reality (Meta consumer Muse)
+This repository is a companion workflow pack, not a native Muse skill installer. Meta's public consumer-Muse documentation describes built-in skills, a browser, connectors, and permissions, but does not document installing an arbitrary GitHub SKILL.md as a native custom skill or provide a built-in Madrasati connector.
+- Give Muse the repository's README, this file, RULES.md, WORKFLOWS.md, and the relevant references as project material for the current task.
+- Ask Muse to confirm its currently available browser, file, web-search, and connector capabilities before relying on them.
+- Use the browser and credential store provided by Muse; never put passwords, cookies, or session tokens in files or prompts.
+- The optional ledger requires Python 3 and a runtime that can execute repository files. If unavailable, use its documented task/evidence schema as a manual artifact rather than claiming it is installed.
+- Never claim a Madrasati API, custom connector, second model, or background integration exists unless it has actually been connected and tested.
+
+## Evidence ledger
+Use `tools/study_ledger.py` when Python execution is available. Keep each task's status distinct: not_started, in_progress, draft_prepared, answers_entered, submission_attempted, submitted_verified, or blocked. Record concise evidence and never put credentials in notes. A submission is verified only after a visible platform receipt or final status.
+
+## Evaluation
+Use `EVALUATION.md` as the acceptance-test checklist. Automated ledger tests validate only the local utility; live Madrasati browsing must be separately verified in the user's authenticated Muse session.
