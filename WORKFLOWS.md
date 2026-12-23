@@ -93,3 +93,14 @@ See `references/research.md` for source hierarchy and multi-model checks.
 
 ## J. Completion report
 For every task report title, type, question count if visible, work completed, whether answers were entered, save/submission state, and visible verification. Do not equate opening a task with completion.
+
+## K. Local Chrome and no-prompt task processing
+1. Connect Muse to the user's personal Chrome using Meta's official Chrome Extension. Confirm that the active tab group is the Muse-controlled group.
+2. If the extension/local browser is not connected, stop browser actions and report the exact setup limitation. Do not quietly use the cloud browser instead.
+3. Scan the Madrasati homework and assessment lists once.
+4. Create a queue: unfinished homework first, then quizzes/exams; sort by visible due date, then preserve platform order. Omit enrichment unless requested.
+5. Open and begin the first eligible task without asking the user to choose.
+6. Finish the permitted task, verify its state, record evidence, and continue to the next queue item.
+7. If blocked, record the exact page/error and continue to the next eligible item.
+8. Ask the user only for an essential missing input or a genuine rule ambiguity that affects direct answer entry.
+9. Provide one consolidated report when the queue is exhausted or no further eligible task can be processed.
