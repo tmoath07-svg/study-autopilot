@@ -37,3 +37,11 @@ Run `python -m unittest discover -s tests -v`.
 
 ## Important limitation
 Meta's consumer Muse has built-in skills, browser access, and connectors, but this repository is not a documented one-click skill installation or a ready-made Madrasati connector. See `MUSE_SETUP.md` before assuming a capability is connected.
+
+
+
+## Local browser and autonomous processing
+- Preferred browser: the user's personal desktop Chrome through Meta's official Muse Chrome Extension.
+- Do not silently fall back to the cloud browser when local browsing was requested.
+- When asked to process schoolwork, scan the queue and start the first eligible task automatically; do not ask the user to choose a starting task.
+- See [MUSE_SETUP.md](MUSE_SETUP.md) for setup and the iPad limitation.
