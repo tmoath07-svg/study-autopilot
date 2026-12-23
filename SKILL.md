@@ -147,3 +147,23 @@ Use `tools/study_ledger.py` when Python execution is available. Keep each task's
 
 ## Evaluation
 Use `EVALUATION.md` as the acceptance-test checklist. Automated ledger tests validate only the local utility; live Madrasati browsing must be separately verified in the user's authenticated Muse session.
+
+## Local browser preference — personal Chrome
+When the user asks to work in Madrasati, use the user's **connected local Chrome through the official Muse Chrome Extension** as the preferred browser, not Muse's cloud browser.
+- The Chrome Extension places Muse in Chrome's side panel and lets it act in its own tab group using the user's existing signed-in session.
+- Do not silently switch to the cloud browser if local Chrome is unavailable. State that the local connection is unavailable and give the exact supported setup path.
+- Do not claim that the iOS/iPad app can control local Safari or install the desktop Chrome Extension. Meta documents the extension for Chrome; this is not an iPad Safari integration.
+- The user can observe the browser and take control. Never request or store passwords, cookies, or session tokens in this repository.
+
+## Autonomous queue — do not ask where to start
+When the user says to process their school work, or has already given the standing instruction to process it:
+1. Open the connected local Chrome session and go to the school platform.
+2. Scan the available homework, quizzes, and exams in one pass.
+3. Build an ordered queue automatically: unfinished homework first, then available quizzes/exams, sorted by visible deadline and then platform order. Ignore enrichment unless requested.
+4. Start the first eligible task immediately. Do not ask "which task should I start with?", "where do you want me to begin?", or ask the user to choose among tasks already visible.
+5. Continue through the queue without pausing for routine preferences. If a task is inaccessible, record the exact blocker and move to the next eligible task.
+6. For each task, inspect its instructions and apply the permission decision in this skill. Complete permitted work and verify the result. For a task explicitly requiring independent unaided work, do not produce or enter answers for submission; record it as restricted and continue to the next eligible task.
+7. Ask the user only when an essential obstacle cannot be resolved from the page or available account context, or when a genuine task-specific rule ambiguity must be resolved before answer entry.
+8. At the end, report all processed, blocked, and remaining tasks in one consolidated summary.
+
+"Start automatically" means automatically discover and begin the next eligible task; it does not mean ignore explicit task rules, bypass platform protections, or claim a submission without confirmation.
