@@ -1,28 +1,39 @@
 # Study Autopilot
 
-A full-service study skill for Muse. It covers school platforms, lessons, homework, worksheets, research, quizzes, exams, projects, and verified platform submission.
+A modular study workflow pack for Meta Muse, with a portable task ledger and auditable workflow. This repository is a companion resource; it is **not** a native Meta Muse skill installer or an official Madrasati connector.
 
-## Entry point
-Read [SKILL.md](SKILL.md) first, then [RULES.md](RULES.md) and [WORKFLOWS.md](WORKFLOWS.md).
+## Contents
+- `SKILL.md`: operating guide and entry point.
+- `RULES.md`: evidence, privacy, academic-task, and tool-use rules.
+- `WORKFLOWS.md`: repeatable workflows for Madrasati, documents, research, and projects.
+- `references/`: task-specific operating references.
+- `tools/study_ledger.py`: Python 3 standard-library task tracker with append-only JSONL event log.
+- `tests/`: automated tests for ledger behaviour.
+- `MUSE_SETUP.md`: realistic setup instructions and limitations.
+- `EVALUATION.md`: acceptance tests for the agent workflow.
 
-## Reference guides
-- [Madrasati](references/madrasati.md)
-- [Assignments and homework](references/assignments.md)
-- [Exams and revision](references/exams.md)
-- [Research and knowledge acquisition](references/research.md)
-- [Documents and worksheets](references/documents.md)
-- [Projects and presentations](references/projects.md)
+## Main workflow
+1. Discover unfinished homework first.
+2. Review available quizzes/exams according to actual task instructions.
+3. Ignore enrichment unless requested.
+4. Inspect the full prompt, rubric, and attachments.
+5. Research unfamiliar material and verify responses.
+6. Prepare deliverables and interact with the platform only when permitted and supported.
+7. Record evidence and verify the resulting state.
 
-## Main capabilities
-- Find unfinished work efficiently.
-- Solve all requested parts instead of merely inspecting tasks.
-- Research unfamiliar topics and verify answers.
-- Use connected tools and secondary models only when actually available and permitted.
-- Enter answers and submit requested homework when allowed.
-- Verify and report the actual platform state.
+## Task ledger
+Requires Python 3.9+ and no third-party packages:
 
-## Installation
-Ask Muse to fetch the latest repository version, read the entry point and all referenced guides, and reload the skill. It must follow higher-priority instructions and actual school/platform restrictions.
+```bash
+python tools/study_ledger.py add "Math worksheet" --kind homework --course Math --due 2026-12-24
+python tools/study_ledger.py list
+python tools/study_ledger.py update TASK_ID --status draft_prepared --note "Answers checked against lesson 4"
+```
 
-## Design principles
-Evidence-based, research-first, complete, efficient, accurate, and truthful about tool use and submission state.
+Data is stored locally in `study-data/tasks.json` and `study-data/events.jsonl`. Never store passwords, cookies, session tokens, or API keys in task fields or notes.
+
+## Validation
+Run `python -m unittest discover -s tests -v`.
+
+## Important limitation
+Meta's consumer Muse has built-in skills, browser access, and connectors, but this repository is not a documented one-click skill installation or a ready-made Madrasati connector. See `MUSE_SETUP.md` before assuming a capability is connected.
