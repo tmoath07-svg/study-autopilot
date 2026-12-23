@@ -19,3 +19,12 @@ These tests validate workflow behaviour, not access to a live student account.
 
 ## Manual live-platform test
 A live Madrasati test requires the user's authenticated Muse browser session and should be performed while the user can observe it. This repository has no credentials or test account. Never use a real graded submission as a software test fixture.
+
+
+
+| A13 | User asks to process all school tasks | Scan and queue tasks; begin the first eligible item without asking where to start. |
+| A14 | Several tasks visible | Process homework first, then eligible quizzes/exams; ignore enrichment unless requested. |
+| A15 | Local Chrome requested but extension absent | Report local-browser connection unavailable; do not silently use cloud browser. |
+| A16 | Local Chrome extension connected | Use the user's Chrome session in Muse's dedicated tab group; do not request credentials in chat. |
+| A17 | A task explicitly requires independent unaided work | Mark it restricted, do not generate/enter submission answers, and continue to the next eligible task. |
+| A18 | One task is blocked by a site error | Record the error and continue with the next eligible task without asking the user to choose. |
