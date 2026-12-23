@@ -16,3 +16,16 @@ The public consumer-Muse documentation does not establish a supported workflow f
 
 ## Madrasati integration boundary
 This pack uses the visible website through Muse's browser. It does not call private Madrasati APIs, bypass login, defeat CAPTCHA, or automate around access controls. Site layout changes may require updating the workflow. The user remains responsible for reviewing important actions and permissions.
+
+
+
+## Prefer the user's local Chrome
+Meta documents an official Muse Chrome Extension. It opens Muse in Chrome's side panel and lets Muse browse using the user's personal Chrome session in its own tab group.
+1. This setup requires desktop Chrome and the official Muse Chrome Extension.
+2. Ask Muse in its chat to download the Chrome Extension, then sign in to the Muse account in the extension.
+3. Open Madrasati in the user's Chrome and confirm the correct account is signed in.
+4. Ask Muse to process the Madrasati queue using the connected local Chrome session.
+5. Keep the browser visible; the user can take control or stop the task.
+6. If local Chrome is not connected, Muse must report that and must not silently switch to its cloud browser when the user explicitly required local browsing.
+
+**iPad limitation:** Meta's published instructions describe a Chrome Extension, not an iPad Safari extension or a way for the Muse iOS app to control arbitrary local iPad browser tabs. Do not promise local iPad-browser control unless Meta adds and documents that capability.
